@@ -1,0 +1,71 @@
+body {
+    padding: 0;
+    margin: 0;
+    background-color: teal;
+}
+
+#para{
+    margin-top: 50px;
+}
+
+/* Header / top black section */
+#bgmii {
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: space-between;  
+}
+
+
+/* Box section - smaller and separated */
+#bgmi {
+    background-color:white;
+    width: 45%;           /* smaller box */
+    margin: 100px auto;    /* gap from header + centered */
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 3px 4px 10px red;
+    text-shadow: 2px 2px 2px red;
+    height: 250px;
+}
+
+/* Images inside box */
+.img {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 100px;
+    
+
+}
+
+.img img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    box-shadow: 2px 2px 2px red;
+    border-radius: 20px;
+}
+
+/* Paragraph text */
+#s {
+    width: 90%;
+    margin: 20px auto;
+    padding: 15px;
+    background: white;
+    border-radius: 8px;
+    font-size: 14px;
+    line-height: 1.6;
+    overflow: hidden;
+}
+h2{
+    margin-left: 250px;
+}
+#aaa{
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 20px;
+    width: 400px;
+
+}
